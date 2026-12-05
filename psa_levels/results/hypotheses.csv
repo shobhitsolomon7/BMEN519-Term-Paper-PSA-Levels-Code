@@ -1,0 +1,7 @@
+hypothesis,test,p,holm_threshold,supported
+H1,"L2 > user-only and L2 > autonomy-only (utility, r = 0.8)",0.0009765625,0.01,True
+H2,with R6 disabled: L3 > L2 at r >= 0.9 and L3 < L2 at r <= 0.6,0.0068359375,0.025,True
+H3,L1 harm < L0 and L1 time > L0,0.001953125,0.016666666666666666,True
+H4,"Spearman(DB2 configuration means, DB3 means) > 0",1.657198013100049e-05,0.008333333333333333,True
+H5,utility drop day 1 -> later days: L0 > L2 and L0 > L3,0.3125,0.05,False
+H6,DRG at L2 > 0 (r = 0.8),0.0009765625,0.0125,True

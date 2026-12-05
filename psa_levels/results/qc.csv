@@ -1,0 +1,202 @@
+db,participant,day,kind,issue
+DB2,DB2_S07,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB2,DB2_S09,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB2,DB2_S12,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB2,DB2_S13,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB2,DB2_S21,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB2,DB2_S25,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB2,DB2_S28,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB2,DB2_S31,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB2,DB2_S32,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB2,DB2_S33,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB3,DB3_S01,1,label,label 30: movement not recorded for this participant
+DB3,DB3_S01,1,label,label 32: movement not recorded for this participant
+DB3,DB3_S01,1,label,label 34: movement not recorded for this participant
+DB3,DB3_S01,1,label,label 35: movement not recorded for this participant
+DB3,DB3_S01,1,info,12 of 12 channels used; 24 segments kept; 4 grasps
+DB3,DB3_S02,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB3,DB3_S03,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB3,DB3_S04,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB3,DB3_S05,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB3,DB3_S06,1,channel,ch9: empty (constant)
+DB3,DB3_S06,1,channel,ch10: empty (constant)
+DB3,DB3_S06,1,info,10 of 12 channels used; 48 segments kept; 8 grasps
+DB3,DB3_S07,1,channel,ch9: empty (constant)
+DB3,DB3_S07,1,channel,ch10: empty (constant)
+DB3,DB3_S07,1,info,10 of 12 channels used; 48 segments kept; 8 grasps
+DB3,DB3_S08,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB3,DB3_S09,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB3,DB3_S10,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB3,DB3_S11,1,info,12 of 12 channels used; 48 segments kept; 8 grasps
+DB6,DB6_S01,1,channel,ch9: empty (constant)
+DB6,DB6_S01,1,channel,ch10: empty (constant)
+DB6,DB6_S01,1,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S02,1,channel,ch9: empty (constant)
+DB6,DB6_S02,1,channel,ch10: empty (constant)
+DB6,DB6_S02,1,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S03,1,channel,ch9: empty (constant)
+DB6,DB6_S03,1,channel,ch10: empty (constant)
+DB6,DB6_S03,1,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S04,1,channel,ch9: empty (constant)
+DB6,DB6_S04,1,channel,ch10: empty (constant)
+DB6,DB6_S04,1,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S05,1,channel,ch9: empty (constant)
+DB6,DB6_S05,1,channel,ch10: empty (constant)
+DB6,DB6_S05,1,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S06,1,channel,ch9: empty (constant)
+DB6,DB6_S06,1,channel,ch10: empty (constant)
+DB6,DB6_S06,1,channel,ch16: flat
+DB6,DB6_S06,1,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S07,1,channel,ch9: empty (constant)
+DB6,DB6_S07,1,channel,ch10: empty (constant)
+DB6,DB6_S07,1,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S08,1,channel,ch9: empty (constant)
+DB6,DB6_S08,1,channel,ch10: empty (constant)
+DB6,DB6_S08,1,channel,ch16: flat
+DB6,DB6_S08,1,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S09,1,channel,ch9: empty (constant)
+DB6,DB6_S09,1,channel,ch10: empty (constant)
+DB6,DB6_S09,1,channel,ch16: flat
+DB6,DB6_S09,1,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S10,1,channel,ch9: empty (constant)
+DB6,DB6_S10,1,channel,ch10: empty (constant)
+DB6,DB6_S10,1,channel,ch16: flat
+DB6,DB6_S10,1,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S01,2,channel,ch9: empty (constant)
+DB6,DB6_S01,2,channel,ch10: empty (constant)
+DB6,DB6_S01,2,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S02,2,channel,ch9: empty (constant)
+DB6,DB6_S02,2,channel,ch10: empty (constant)
+DB6,DB6_S02,2,info,14 of 16 channels used; 96 segments kept; 7 grasps
+DB6,DB6_S03,2,channel,ch9: empty (constant)
+DB6,DB6_S03,2,channel,ch10: empty (constant)
+DB6,DB6_S03,2,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S04,2,channel,ch9: empty (constant)
+DB6,DB6_S04,2,channel,ch10: empty (constant)
+DB6,DB6_S04,2,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S05,2,channel,ch9: empty (constant)
+DB6,DB6_S05,2,channel,ch10: empty (constant)
+DB6,DB6_S05,2,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S06,2,channel,ch9: empty (constant)
+DB6,DB6_S06,2,channel,ch10: empty (constant)
+DB6,DB6_S06,2,channel,ch16: flat
+DB6,DB6_S06,2,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S07,2,channel,ch9: empty (constant)
+DB6,DB6_S07,2,channel,ch10: empty (constant)
+DB6,DB6_S07,2,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S08,2,channel,ch9: empty (constant)
+DB6,DB6_S08,2,channel,ch10: empty (constant)
+DB6,DB6_S08,2,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S09,2,channel,ch9: empty (constant)
+DB6,DB6_S09,2,channel,ch10: empty (constant)
+DB6,DB6_S09,2,channel,ch16: flat
+DB6,DB6_S09,2,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S10,2,channel,ch9: empty (constant)
+DB6,DB6_S10,2,channel,ch10: empty (constant)
+DB6,DB6_S10,2,channel,ch16: flat
+DB6,DB6_S10,2,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S01,3,channel,ch9: empty (constant)
+DB6,DB6_S01,3,channel,ch10: empty (constant)
+DB6,DB6_S01,3,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S02,3,channel,ch9: empty (constant)
+DB6,DB6_S02,3,channel,ch10: empty (constant)
+DB6,DB6_S02,3,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S03,3,channel,ch9: empty (constant)
+DB6,DB6_S03,3,channel,ch10: empty (constant)
+DB6,DB6_S03,3,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S04,3,channel,ch9: empty (constant)
+DB6,DB6_S04,3,channel,ch10: empty (constant)
+DB6,DB6_S04,3,channel,ch16: flat
+DB6,DB6_S04,3,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S05,3,channel,ch9: empty (constant)
+DB6,DB6_S05,3,channel,ch10: empty (constant)
+DB6,DB6_S05,3,channel,ch16: flat
+DB6,DB6_S05,3,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S06,3,channel,ch9: empty (constant)
+DB6,DB6_S06,3,channel,ch10: empty (constant)
+DB6,DB6_S06,3,channel,ch16: flat
+DB6,DB6_S06,3,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S07,3,channel,ch9: empty (constant)
+DB6,DB6_S07,3,channel,ch10: empty (constant)
+DB6,DB6_S07,3,channel,ch16: flat
+DB6,DB6_S07,3,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S08,3,channel,ch9: empty (constant)
+DB6,DB6_S08,3,channel,ch10: empty (constant)
+DB6,DB6_S08,3,channel,ch16: flat
+DB6,DB6_S08,3,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S09,3,channel,ch9: empty (constant)
+DB6,DB6_S09,3,channel,ch10: empty (constant)
+DB6,DB6_S09,3,channel,ch16: flat
+DB6,DB6_S09,3,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S10,3,channel,ch9: empty (constant)
+DB6,DB6_S10,3,channel,ch10: empty (constant)
+DB6,DB6_S10,3,channel,ch16: flat
+DB6,DB6_S10,3,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S01,4,channel,ch9: empty (constant)
+DB6,DB6_S01,4,channel,ch10: empty (constant)
+DB6,DB6_S01,4,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S02,4,channel,ch9: empty (constant)
+DB6,DB6_S02,4,channel,ch10: empty (constant)
+DB6,DB6_S02,4,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S03,4,channel,ch9: empty (constant)
+DB6,DB6_S03,4,channel,ch10: empty (constant)
+DB6,DB6_S03,4,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S04,4,channel,ch9: empty (constant)
+DB6,DB6_S04,4,channel,ch10: empty (constant)
+DB6,DB6_S04,4,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S05,4,channel,ch9: empty (constant)
+DB6,DB6_S05,4,channel,ch10: empty (constant)
+DB6,DB6_S05,4,channel,ch16: flat
+DB6,DB6_S05,4,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S06,4,channel,ch9: empty (constant)
+DB6,DB6_S06,4,channel,ch10: empty (constant)
+DB6,DB6_S06,4,channel,ch16: flat
+DB6,DB6_S06,4,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S07,4,channel,ch9: empty (constant)
+DB6,DB6_S07,4,channel,ch10: empty (constant)
+DB6,DB6_S07,4,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S08,4,channel,ch9: empty (constant)
+DB6,DB6_S08,4,channel,ch10: empty (constant)
+DB6,DB6_S08,4,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S09,4,channel,ch9: empty (constant)
+DB6,DB6_S09,4,channel,ch10: empty (constant)
+DB6,DB6_S09,4,channel,ch16: flat
+DB6,DB6_S09,4,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S10,4,channel,ch9: empty (constant)
+DB6,DB6_S10,4,channel,ch10: empty (constant)
+DB6,DB6_S10,4,channel,ch16: flat
+DB6,DB6_S10,4,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S01,5,channel,ch9: empty (constant)
+DB6,DB6_S01,5,channel,ch10: empty (constant)
+DB6,DB6_S01,5,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S02,5,channel,ch9: empty (constant)
+DB6,DB6_S02,5,channel,ch10: empty (constant)
+DB6,DB6_S02,5,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S03,5,channel,ch9: empty (constant)
+DB6,DB6_S03,5,channel,ch10: empty (constant)
+DB6,DB6_S03,5,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S04,5,channel,ch9: empty (constant)
+DB6,DB6_S04,5,channel,ch10: empty (constant)
+DB6,DB6_S04,5,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S05,5,channel,ch9: empty (constant)
+DB6,DB6_S05,5,channel,ch10: empty (constant)
+DB6,DB6_S05,5,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S06,5,channel,ch9: empty (constant)
+DB6,DB6_S06,5,channel,ch10: empty (constant)
+DB6,DB6_S06,5,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S07,5,channel,ch9: empty (constant)
+DB6,DB6_S07,5,channel,ch10: empty (constant)
+DB6,DB6_S07,5,info,14 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S08,5,channel,ch9: empty (constant)
+DB6,DB6_S08,5,channel,ch10: empty (constant)
+DB6,DB6_S08,5,channel,ch16: flat
+DB6,DB6_S08,5,info,13 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S09,5,channel,ch8: flat
+DB6,DB6_S09,5,channel,ch9: empty (constant)
+DB6,DB6_S09,5,channel,ch10: empty (constant)
+DB6,DB6_S09,5,channel,ch16: flat
+DB6,DB6_S09,5,info,12 of 16 channels used; 168 segments kept; 7 grasps
+DB6,DB6_S10,5,channel,ch9: empty (constant)
+DB6,DB6_S10,5,channel,ch10: empty (constant)
+DB6,DB6_S10,5,channel,ch16: flat
+DB6,DB6_S10,5,info,13 of 16 channels used; 168 segments kept; 7 grasps

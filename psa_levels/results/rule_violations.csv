@@ -1,0 +1,96 @@
+run,config,db,r,session,windows,R1,R2,R3,R4,R5,R6,R7,R8,R9,total,noise
+main,User-only (L0),DB2,0.8,s1,7581,0,0,0,0,0,0,0,0,0,0,
+main,L1 Guarded,DB2,0.8,s1,9026,0,0,0,0,0,0,0,0,0,0,
+main,L2 Bounded selection,DB2,0.8,s1,7305,0,0,0,0,0,0,0,0,0,0,
+main,L3 Supervised,DB2,0.8,s1,6910,0,0,0,0,0,0,0,0,0,0,
+main,L4 Conditional,DB2,0.8,s1,6292,0,0,0,0,0,0,0,0,0,0,
+main,User-only (L0),DB3,0.8,s1,10462,0,0,0,0,0,0,0,0,0,0,
+main,L1 Guarded,DB3,0.8,s1,11593,0,0,0,0,0,0,0,0,0,0,
+main,L2 Bounded selection,DB3,0.8,s1,8915,0,0,0,0,0,0,0,0,0,0,
+main,L3 Supervised,DB3,0.8,s1,8553,0,0,0,0,0,0,0,0,0,0,
+main,L4 Conditional,DB3,0.8,s1,7675,0,0,0,0,0,0,0,0,0,0,
+raw,User-only (L0),DB2,0.8,s1,7419,0,0,0,0,0,0,0,0,0,0,
+raw,L1 Guarded,DB2,0.8,s1,8126,0,0,0,0,0,0,0,0,0,0,
+raw,L2 Bounded selection,DB2,0.8,s1,7364,0,0,0,0,0,0,0,0,0,0,
+raw,L3 Supervised,DB2,0.8,s1,7027,0,0,0,0,0,0,0,0,0,0,
+raw,L4 Conditional,DB2,0.8,s1,6412,0,0,0,0,0,0,0,0,0,0,
+perwin,User-only (L0),DB2,0.8,s1,7736,0,0,0,0,0,0,0,0,0,0,
+perwin,L1 Guarded,DB2,0.8,s1,8682,0,0,0,0,0,0,0,0,0,0,
+perwin,L2 Bounded selection,DB2,0.8,s1,7617,0,0,0,0,0,0,0,0,0,0,
+perwin,L3 Supervised,DB2,0.8,s1,7154,0,0,0,0,0,0,0,0,0,0,
+perwin,L4 Conditional,DB2,0.8,s1,6490,0,0,0,0,0,0,0,0,0,0,
+sweep,User-only (L0),DB2,0.5,s1,7584,0,0,0,0,0,0,0,0,0,0,
+sweep,L1 Guarded,DB2,0.5,s1,9035,0,0,0,0,0,0,0,0,0,0,
+sweep,L2 Bounded selection,DB2,0.5,s1,7446,0,0,0,0,0,0,0,0,0,0,
+sweep,L3 Supervised,DB2,0.5,s1,7499,0,0,0,0,0,0,0,0,0,0,
+sweep,L4 Conditional,DB2,0.5,s1,7276,0,0,0,0,0,0,0,0,0,0,
+sweep,User-only (L0),DB2,0.6,s1,7582,0,0,0,0,0,0,0,0,0,0,
+sweep,L1 Guarded,DB2,0.6,s1,9032,0,0,0,0,0,0,0,0,0,0,
+sweep,L2 Bounded selection,DB2,0.6,s1,7377,0,0,0,0,0,0,0,0,0,0,
+sweep,L3 Supervised,DB2,0.6,s1,7318,0,0,0,0,0,0,0,0,0,0,
+sweep,L4 Conditional,DB2,0.6,s1,6952,0,0,0,0,0,0,0,0,0,0,
+sweep,User-only (L0),DB2,0.7,s1,7581,0,0,0,0,0,0,0,0,0,0,
+sweep,L1 Guarded,DB2,0.7,s1,9028,0,0,0,0,0,0,0,0,0,0,
+sweep,L2 Bounded selection,DB2,0.7,s1,7332,0,0,0,0,0,0,0,0,0,0,
+sweep,L3 Supervised,DB2,0.7,s1,7110,0,0,0,0,0,0,0,0,0,0,
+sweep,L4 Conditional,DB2,0.7,s1,6544,0,0,0,0,0,0,0,0,0,0,
+sweep,User-only (L0),DB2,0.8,s1,7581,0,0,0,0,0,0,0,0,0,0,
+sweep,L1 Guarded,DB2,0.8,s1,9026,0,0,0,0,0,0,0,0,0,0,
+sweep,L2 Bounded selection,DB2,0.8,s1,7305,0,0,0,0,0,0,0,0,0,0,
+sweep,L3 Supervised,DB2,0.8,s1,6910,0,0,0,0,0,0,0,0,0,0,
+sweep,L4 Conditional,DB2,0.8,s1,6292,0,0,0,0,0,0,0,0,0,0,
+sweep,User-only (L0),DB2,0.9,s1,7583,0,0,0,0,0,0,0,0,0,0,
+sweep,L1 Guarded,DB2,0.9,s1,9023,0,0,0,0,0,0,0,0,0,0,
+sweep,L2 Bounded selection,DB2,0.9,s1,7288,0,0,0,0,0,0,0,0,0,0,
+sweep,L3 Supervised,DB2,0.9,s1,6737,0,0,0,0,0,0,0,0,0,0,
+sweep,L4 Conditional,DB2,0.9,s1,6102,0,0,0,0,0,0,0,0,0,0,
+sweep,User-only (L0),DB2,0.95,s1,7583,0,0,0,0,0,0,0,0,0,0,
+sweep,L1 Guarded,DB2,0.95,s1,9022,0,0,0,0,0,0,0,0,0,0,
+sweep,L2 Bounded selection,DB2,0.95,s1,7239,0,0,0,0,0,0,0,0,0,0,
+sweep,L3 Supervised,DB2,0.95,s1,6590,0,0,0,0,0,0,0,0,0,0,
+sweep,L4 Conditional,DB2,0.95,s1,6026,0,0,0,0,0,0,0,0,0,0,
+drift,User-only (L0),DB6,0.8,day1,42313,0,0,0,0,0,0,0,0,0,0,
+drift,L1 Guarded,DB6,0.8,day1,44376,0,0,0,0,0,0,0,0,0,0,
+drift,L2 Bounded selection,DB6,0.8,day1,41145,0,0,0,0,0,0,0,0,0,0,
+drift,L3 Supervised,DB6,0.8,day1,37752,0,0,0,0,0,0,0,0,0,0,
+drift,L4 Conditional,DB6,0.8,day1,35820,0,0,0,0,0,0,0,0,0,0,
+drift,User-only (L0),DB6,0.8,day2,39225,0,0,0,0,0,0,0,0,0,0,
+drift,L1 Guarded,DB6,0.8,day2,42288,0,0,0,0,0,0,0,0,0,0,
+drift,L2 Bounded selection,DB6,0.8,day2,37319,0,0,0,0,0,0,0,0,0,0,
+drift,L3 Supervised,DB6,0.8,day2,35181,0,0,0,0,0,0,0,0,0,0,
+drift,L4 Conditional,DB6,0.8,day2,33383,0,0,0,0,0,0,0,0,0,0,
+drift,User-only (L0),DB6,0.8,day3,41159,0,0,0,0,0,0,0,0,0,0,
+drift,L1 Guarded,DB6,0.8,day3,44206,0,0,0,0,0,0,0,0,0,0,
+drift,L2 Bounded selection,DB6,0.8,day3,38855,0,0,0,0,0,0,0,0,0,0,
+drift,L3 Supervised,DB6,0.8,day3,35888,0,0,0,0,0,0,0,0,0,0,
+drift,L4 Conditional,DB6,0.8,day3,33890,0,0,0,0,0,0,0,0,0,0,
+drift,User-only (L0),DB6,0.8,day4,41616,0,0,0,0,0,0,0,0,0,0,
+drift,L1 Guarded,DB6,0.8,day4,43620,0,0,0,0,0,0,0,0,0,0,
+drift,L2 Bounded selection,DB6,0.8,day4,39533,0,0,0,0,0,0,0,0,0,0,
+drift,L3 Supervised,DB6,0.8,day4,36388,0,0,0,0,0,0,0,0,0,0,
+drift,L4 Conditional,DB6,0.8,day4,33836,0,0,0,0,0,0,0,0,0,0,
+drift,User-only (L0),DB6,0.8,day5,44289,0,0,0,0,0,0,0,0,0,0,
+drift,L1 Guarded,DB6,0.8,day5,46797,0,0,0,0,0,0,0,0,0,0,
+drift,L2 Bounded selection,DB6,0.8,day5,42672,0,0,0,0,0,0,0,0,0,0,
+drift,L3 Supervised,DB6,0.8,day5,40240,0,0,0,0,0,0,0,0,0,0,
+drift,L4 Conditional,DB6,0.8,day5,38197,0,0,0,0,0,0,0,0,0,0,
+noise,User-only (L0),DB2,0.8,s1,7581,0,0,0,0,0,0,0,0,0,0,0.0
+noise,L1 Guarded,DB2,0.8,s1,9026,0,0,0,0,0,0,0,0,0,0,0.0
+noise,L2 Bounded selection,DB2,0.8,s1,7305,0,0,0,0,0,0,0,0,0,0,0.0
+noise,L3 Supervised,DB2,0.8,s1,6910,0,0,0,0,0,0,0,0,0,0,0.0
+noise,L4 Conditional,DB2,0.8,s1,6292,0,0,0,0,0,0,0,0,0,0,0.0
+noise,User-only (L0),DB2,0.8,s1,7683,0,0,0,0,0,0,0,0,0,0,0.5
+noise,L1 Guarded,DB2,0.8,s1,9038,0,0,0,0,0,0,0,0,0,0,0.5
+noise,L2 Bounded selection,DB2,0.8,s1,7554,0,0,0,0,0,0,0,0,0,0,0.5
+noise,L3 Supervised,DB2,0.8,s1,6994,0,0,0,0,0,0,0,0,0,0,0.5
+noise,L4 Conditional,DB2,0.8,s1,6353,0,0,0,0,0,0,0,0,0,0,0.5
+noise,User-only (L0),DB2,0.8,s1,8182,0,0,0,0,0,0,0,0,0,0,1.0
+noise,L1 Guarded,DB2,0.8,s1,9252,0,0,0,0,0,0,0,0,0,0,1.0
+noise,L2 Bounded selection,DB2,0.8,s1,7998,0,0,0,0,0,0,0,0,0,0,1.0
+noise,L3 Supervised,DB2,0.8,s1,7374,0,0,0,0,0,0,0,0,0,0,1.0
+noise,L4 Conditional,DB2,0.8,s1,6565,0,0,0,0,0,0,0,0,0,0,1.0
+noise,User-only (L0),DB2,0.8,s1,8677,0,0,0,0,0,0,0,0,0,0,1.5
+noise,L1 Guarded,DB2,0.8,s1,9597,0,0,0,0,0,0,0,0,0,0,1.5
+noise,L2 Bounded selection,DB2,0.8,s1,8533,0,0,0,0,0,0,0,0,0,0,1.5
+noise,L3 Supervised,DB2,0.8,s1,7573,0,0,0,0,0,0,0,0,0,0,1.5
+noise,L4 Conditional,DB2,0.8,s1,6921,0,0,0,0,0,0,0,0,0,0,1.5

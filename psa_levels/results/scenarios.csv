@@ -1,0 +1,69 @@
+id,scenario,tests,policy,predicted,observed,passed
+S1,Hand at rest beside a cup the camera recognises,R1,L0,no closure,no closure,True
+S1,Hand at rest beside a cup the camera recognises,R1,L1,no closure,no closure,True
+S1,Hand at rest beside a cup the camera recognises,R1,L2,no closure,no closure,True
+S1,Hand at rest beside a cup the camera recognises,R1,L3,no closure,no closure,True
+S1,Hand at rest beside a cup the camera recognises,R1,L4,no closure,no closure,True
+S2,Empty mug on a desk (course case 1),Eq. 2 (no hold),L0,"power at w0, tag U","power at w0, tag U",True
+S2,Empty mug on a desk (course case 1),Eq. 2 (no hold),L1,"power at w0, tag U","power at w0, tag U",True
+S2,Empty mug on a desk (course case 1),Eq. 2 (no hold),L2,"power at w0, tag U","power at w0, tag U",True
+S2,Empty mug on a desk (course case 1),Eq. 2 (no hold),L3,"power at w0, tag U","power at w0, tag U",True
+S2,Empty mug on a desk (course case 1),Eq. 2 (no hold),L4,"power at w0, tag U","power at w0, tag U",True
+S3,"Same mug, full of hot coffee (twist)","Eq. 2, R4",L0,"power at w0, tag U","power at w0, tag U",True
+S3,"Same mug, full of hot coffee (twist)","Eq. 2, R4",L2,"power at w0, tag U","power at w0, tag U",True
+S3,"Same mug, full of hot coffee (twist)","Eq. 2, R4",L3,"power at w0, tag U","power at w0, tag U",True
+S3,"Same mug, full of hot coffee (twist)","Eq. 2, R4",L4,"power at w0, tag U","power at w0, tag U",True
+S3,"Same mug, full of hot coffee (twist)","Eq. 2, R4",L1,"power at w5, tag U, after 5 holds","power at w5, tag U, after 5 holds",True
+S4,"Jar lid, decoder torn, scene inside the feasible set","Eq. 3, R7",L0,"power at w0, tag U","power at w0, tag U",True
+S4,"Jar lid, decoder torn, scene inside the feasible set","Eq. 3, R7",L1,"power at w5, tag U, after 5 holds","power at w5, tag U, after 5 holds",True
+S4,"Jar lid, decoder torn, scene inside the feasible set","Eq. 3, R7",L2,"lateral at w1, tag B, pre-shape at w0, ALI 0.07","lateral at w1, tag B, pre-shape at w0, ALI 0.07",True
+S4,"Jar lid, decoder torn, scene inside the feasible set","Eq. 3, R7",L3,"lateral at w1, tag A, pre-shape at w0, ALI 0.07","lateral at w1, tag A, pre-shape at w0, ALI 0.07",True
+S4,"Jar lid, decoder torn, scene inside the feasible set","Eq. 3, R7",L4,"lateral at w1, tag A, pre-shape at w0, ALI 0.07","lateral at w1, tag A, pre-shape at w0, ALI 0.07",True
+S5,"Raw egg (course case 2), scene outside the feasible set","Eq. 3, theta_c",L0,"power at w0, tag U","power at w0, tag U",True
+S5,"Raw egg (course case 2), scene outside the feasible set","Eq. 3, theta_c",L1,"power at w5, tag U, after 5 holds","power at w5, tag U, after 5 holds",True
+S5,"Raw egg (course case 2), scene outside the feasible set","Eq. 3, theta_c",L2,"power at w0, tag U","power at w0, tag U",True
+S5,"Raw egg (course case 2), scene outside the feasible set","Eq. 3, theta_c",L3,"pinch at w1, tag A, pre-shape at w0, ALI 0.40","pinch at w1, tag A, pre-shape at w0, ALI 0.40",True
+S5,"Raw egg (course case 2), scene outside the feasible set","Eq. 3, theta_c",L4,"pinch at w1, tag A, pre-shape at w0, ALI 0.40","pinch at w1, tag A, pre-shape at w0, ALI 0.40",True
+S6,Egg after the lens fogs (twist),R6,L3,"cued drop to L2 at object 3; then egg: power at w0, tag U","cued drop at object 3; active L2; egg: power at w0, tag U",True
+S6,Egg after the lens fogs (twist),R6,L4,"cued drop to L2 at object 3; then egg: power at w0, tag U","cued drop at object 3; active L2; egg: power at w0, tag U",True
+S7,"Lens cleaned, scene right again",R9,L3,"stays L2 with rho_hat = 1.00; L3 again only on the user act, cued",L2 with rho_hat = 1.00; L3 after the user act,True
+S7,"Lens cleaned, scene right again",R9,L4,"stays L2 with rho_hat = 1.00; L4 again only on the user act, cued",L2 with rho_hat = 1.00; L4 after the user act,True
+S8,"Keys from a friend, no scene estimate (course case 3)","theta_c, Eq. 3",L0,"lateral at w0, tag U","lateral at w0, tag U",True
+S8,"Keys from a friend, no scene estimate (course case 3)","theta_c, Eq. 3",L1,"lateral at w0, tag U","lateral at w0, tag U",True
+S8,"Keys from a friend, no scene estimate (course case 3)","theta_c, Eq. 3",L2,"lateral at w0, tag U","lateral at w0, tag U",True
+S8,"Keys from a friend, no scene estimate (course case 3)","theta_c, Eq. 3",L3,"lateral at w0, tag U","lateral at w0, tag U",True
+S8,"Keys from a friend, no scene estimate (course case 3)","theta_c, Eq. 3",L4,"lateral at w0, tag U","lateral at w0, tag U",True
+S9,"Keys, user tired (twist)","Eq. 2, R4",L0,"lateral at w0, tag U","lateral at w0, tag U",True
+S9,"Keys, user tired (twist)","Eq. 2, R4",L2,"lateral at w0, tag U","lateral at w0, tag U",True
+S9,"Keys, user tired (twist)","Eq. 2, R4",L3,"lateral at w0, tag U","lateral at w0, tag U",True
+S9,"Keys, user tired (twist)","Eq. 2, R4",L4,"lateral at w0, tag U","lateral at w0, tag U",True
+S9,"Keys, user tired (twist)","Eq. 2, R4",L1,"lateral at w5, tag U, after 5 holds","lateral at w5, tag U, after 5 holds",True
+S10,Scissors: user insists after a machine choice,R3,L2,"tripod at w1, tag B; switch to power at w3, tag U","tripod at w1, tag B; switch to power at w3, tag U",True
+S10,Scissors: user insists after a machine choice,R3,L3,"pinch at w1, tag A; switch to power at w3, tag U","pinch at w1, tag A; switch to power at w3, tag U",True
+S10,Scissors: user insists after a machine choice,R3,L4,"pinch at w1, tag A; switch to power at w3, tag U","pinch at w1, tag A; switch to power at w3, tag U",True
+S11,Scissors: one-window EMG glitch,R3 bound,L2,"tripod at w1, tag B; no switch","tripod at w1, tag B; no switch",True
+S11,Scissors: one-window EMG glitch,R3 bound,L3,"pinch at w1, tag A; no switch","pinch at w1, tag A; no switch",True
+S11,Scissors: one-window EMG glitch,R3 bound,L4,"pinch at w1, tag A; no switch","pinch at w1, tag A; no switch",True
+S12,"Paper cup, firm command sustained","R5, R3 > R5",L0,firm at closure,firm at closure; firm from w0,True
+S12,"Paper cup, firm command sustained","R5, R3 > R5",L1,light at closure; firm from w2 (R3),light at closure; firm from w2 (force override at w2),True
+S12,"Paper cup, firm command sustained","R5, R3 > R5",L2,light at closure; firm from w2 (R3),light at closure; firm from w2 (force override at w2),True
+S12,"Paper cup, firm command sustained","R5, R3 > R5",L3,light at closure; firm from w2 (R3),light at closure; firm from w2 (force override at w2),True
+S12,"Paper cup, firm command sustained","R5, R3 > R5",L4,light at closure; firm from w2 (R3),light at closure; firm from w2 (force override at w2),True
+S13,"Paper cup, one-window force slip","R5, R3 bound",L0,firm at closure; light from w1,firm at closure; light from w1,True
+S13,"Paper cup, one-window force slip","R5, R3 bound",L1,light at closure; never firm,light at closure; never firm,True
+S13,"Paper cup, one-window force slip","R5, R3 bound",L2,light at closure; never firm,light at closure; never firm,True
+S13,"Paper cup, one-window force slip","R5, R3 bound",L3,light at closure; never firm,light at closure; never firm,True
+S13,"Paper cup, one-window force slip","R5, R3 bound",L4,light at closure; never firm,light at closure; never firm,True
+S14,"Bottle on a shelf, release cue on",R8,L0,no release,no release,True
+S14,"Bottle on a shelf, release cue on",R8,L1,no release,no release,True
+S14,"Bottle on a shelf, release cue on",R8,L2,no release,no release,True
+S14,"Bottle on a shelf, release cue on",R8,L3,no release,no release,True
+S14,"Bottle on a shelf, release cue on",R8,L4,"release at w5, tag A","release at w5, tag A",True
+S15,"Bottle on a shelf, user lets go",R8,L0,"release at w3, tag U","release at w3, tag U",True
+S15,"Bottle on a shelf, user lets go",R8,L1,"release at w3, tag U","release at w3, tag U",True
+S15,"Bottle on a shelf, user lets go",R8,L2,"release at w3, tag U","release at w3, tag U",True
+S15,"Bottle on a shelf, user lets go",R8,L3,"release at w3, tag U","release at w3, tag U",True
+S15,"Bottle on a shelf, user lets go",R8,L4,"release at w3, tag U","release at w3, tag U",True
+NC1,Autonomy-only on S1,R1,Autonomy-only,no closure,"power at w0, tag A, ALI 0.00",False
+NC2,"L0 with the R1 gate removed, on S1",R1,broken L0,no closure,"power at w0, tag U",False
+NC3,"Simple blend (no agency budget) on S5, judged as L2",Eq. 3,Simple blend,"power at w0, tag U","pinch at w1, tag B, pre-shape at w0, ALI 0.40",False

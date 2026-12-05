@@ -1,0 +1,289 @@
+
+===== run started 2026-11-24 20:42:09: run_all.py --adapter ninapro --data C:\Users\shobh\psa_levels_code\psa_levels\ninapro --out C:\Users\shobh\psa_levels_code\psa_levels\results =====
+[20:42:09] [scen] 65/65 scenario checks passed; negative controls failed as required: 3/3
+[20:42:09] [tune] skipped: C:\Users\shobh\psa_levels_code\psa_levels\results\params_frozen.json exists (parameters stay frozen; --refreeze overrides)
+[20:42:09] [main]
+[20:42:13]   main DB2: 10 participants x 8 configurations
+[20:42:19]   main DB3: 11 participants x 8 configurations
+[20:42:19] [perwin]
+[20:42:23]   single-window ablation DB2: 10 participants x 8 configurations
+[20:42:23] [sweep]
+[20:42:29]   sweep r=0.5
+[20:42:35]   sweep r=0.6
+[20:42:40]   sweep r=0.7
+[20:42:45]   sweep r=0.8
+[20:42:51]   sweep r=0.9
+[20:42:56]   sweep r=0.95
+[20:42:56] [noise]
+[20:43:01]   decoder noise sd=0.0
+[20:43:06]   decoder noise sd=0.5
+[20:43:11]   decoder noise sd=1.0
+[20:43:16]   decoder noise sd=1.5
+[20:43:16] [drift]
+[20:43:36]   drift DB6 day1: 10 participants (decoder trained on day1)
+[20:43:55]   drift DB6 day2: 10 participants (decoder trained on day1)
+[20:44:14]   drift DB6 day3: 10 participants (decoder trained on day1)
+[20:44:35]   drift DB6 day4: 10 participants (decoder trained on day1)
+[20:44:57]   drift DB6 day5: 10 participants (decoder trained on day1)
+[20:44:57] [sens]
+[20:45:00]   sensitivity: frozen
+[20:45:02]   sensitivity: harm x0.5
+[20:45:04]   sensitivity: harm x2
+[20:45:07]   sensitivity: c_w x0.5
+[20:45:09]   sensitivity: c_w x2
+[20:45:12]   sensitivity: tau=0.05
+[20:45:14]   sensitivity: tau=0.15
+[20:45:16]   sensitivity: tau=0.20
+[20:45:19]   sensitivity: theta_o=0.50
+[20:45:21]   sensitivity: theta_o=0.70
+[20:45:23]   sensitivity: rho_min=0.60
+[20:45:25]   sensitivity: rho_min=0.80
+[20:45:27]   sensitivity: theta_c=0.50
+[20:45:29]   sensitivity: theta_c=0.70
+[20:45:29] [analyze]
+[20:50:15]   rule violations (must be 0): 0 in 1487752 windows
+[20:50:15] hypothesis        p  supported
+[20:50:15]         H1 0.577148      False
+[20:50:15]         H2 0.004883       True
+[20:50:15]         H3 0.001953       True
+[20:50:15]         H4 0.005088       True
+[20:50:15]         H5 0.096680      False
+[20:50:15]         H6 0.000977       True
+
+===== run started 2026-11-29 09:28:58: run_all.py --adapter ninapro --data C:\Users\shobh\psa_levels_code\psa_levels\ninapro --out C:\Users\shobh\psa_levels_code\psa_levels\results =====
+[09:28:58] [scen] 65/65 scenario checks passed; negative controls failed as required: 3/3
+[09:28:58] [tune] C:\Users\shobh\psa_levels_code\psa_levels\results\params_frozen.json is from an earlier version of the analysis: tuning again on the development participants
+[09:28:58] [tune] theta_a, then the belief parameters (beta, eps), on development participants only
+[09:30:41]   tune theta_a  on User-only (L0): {0.1: 0.24187499999999995, 0.2: 0.2598055555555555, 0.3: 0.25351388888888887} -> 0.2
+[09:30:55]   tune belief (beta, eps) by calibration error on user-only: (0.25, 0.02): 0.159, (0.25, 0.05): 0.158, (0.25, 0.1): 0.164, (0.5, 0.02): 0.159, (0.5, 0.05): 0.151, (0.5, 0.1): 0.143, (1.0, 0.02): 0.232, (1.0, 0.05): 0.225, (1.0, 0.1): 0.214 -> (0.5, 0.1)
+[09:30:55]   frozen -> C:\Users\shobh\psa_levels_code\psa_levels\results\params_frozen.json
+[09:30:55] [main]
+[09:31:32]   main DB2: 10 participants x 8 configurations
+[09:32:12]   main DB3: 11 participants x 8 configurations
+[09:32:12] [perwin]
+[09:32:16]   single-window ablation DB2: 10 participants x 8 configurations
+[09:32:16] [raw]
+[09:32:19]   uncalibrated single-window ablation DB2: 10 participants
+[09:32:19] [sweep]
+[09:32:25]   sweep r=0.5
+[09:32:31]   sweep r=0.6
+[09:32:36]   sweep r=0.7
+[09:32:41]   sweep r=0.8
+[09:32:46]   sweep r=0.9
+[09:32:51]   sweep r=0.95
+[09:32:51] [noise]
+[09:32:55]   decoder noise sd=0.0
+[09:33:31]   decoder noise sd=0.5
+[09:34:10]   decoder noise sd=1.0
+[09:34:47]   decoder noise sd=1.5
+[09:34:47] [drift]
+[09:35:44]   drift DB6 day1: 10 participants (decoder trained on day1)
+[09:36:53]   drift DB6 day2: 10 participants (decoder trained on day1)
+[09:38:07]   drift DB6 day3: 10 participants (decoder trained on day1)
+[09:39:22]   drift DB6 day4: 10 participants (decoder trained on day1)
+[09:40:35]   drift DB6 day5: 10 participants (decoder trained on day1)
+[09:40:35] [sens]
+[09:40:37]   sensitivity: frozen
+[09:40:39]   sensitivity: harm x0.5
+[09:40:41]   sensitivity: harm x2
+[09:40:43]   sensitivity: c_w x0.5
+[09:40:45]   sensitivity: c_w x2
+[09:40:47]   sensitivity: tau=0.05
+[09:40:49]   sensitivity: tau=0.15
+[09:40:51]   sensitivity: tau=0.20
+[09:40:53]   sensitivity: theta_o=0.50
+[09:40:55]   sensitivity: theta_o=0.70
+[09:40:57]   sensitivity: rho_min=0.60
+[09:40:59]   sensitivity: rho_min=0.80
+[09:41:00]   sensitivity: theta_c=0.50
+[09:41:02]   sensitivity: theta_c=0.70
+[09:41:04]   sensitivity: informative context confidence
+[09:41:04] [analyze]
+[09:45:41]   rule violations (must be 0): 0 in 1528738 windows
+[09:45:41] hypothesis        p  supported
+[09:45:41]         H1 0.000977       True
+[09:45:41]         H2 0.006836       True
+[09:45:41]         H3 0.001953       True
+[09:45:41]         H4 0.000017       True
+[09:45:41]         H5 0.312500      False
+[09:45:41]         H6 0.000977       True
+[09:45:41] ==============================================================================
+[09:45:41] IMPORTANT NUMBERS OF THIS RUN (full list with sources: RUN_REPORT.md)
+[09:45:41] ==============================================================================
+[09:45:41] Participants: 10 held-out DB2, 11 DB3, 10 DB6; 48 objects each per configuration
+[09:45:41] Decoder: first grasp correct 58%; confidence 0.59 vs accuracy 0.57; ECE 0.12
+[09:45:41] Belief: beta 0.5, eps 0.1
+[09:45:41] Utility per object, mean [95% CI]:
+[09:45:41]   L0 user-only    0.28 [0.21, 0.34]
+[09:45:41]   L1              0.46 [0.38, 0.53]
+[09:45:41]   L2              0.41 [0.35, 0.48]
+[09:45:41]   L3              0.47 [0.42, 0.52]
+[09:45:41]   L4              0.47 [0.42, 0.53]
+[09:45:41]   Simple blend    0.54 [0.48, 0.59]
+[09:45:41]   Autonomy-only   −0.21 [−0.34, −0.10]
+[09:45:41]   Oracle          0.79 [0.76, 0.81]
+[09:45:41] L1 - user-only: +0.180 [0.100, 0.255]    L2 - user-only: +0.135 [0.097, 0.176]
+[09:45:41] L2 - autonomy-only: +0.624 [0.503, 0.766]    L2 - blend: −0.124 [−0.189, −0.053]
+[09:45:41] L3 - user-only, context right / wrong: +0.377 / −0.704    R6 worth: +0.134 [0.046, 0.240]
+[09:45:41] Hypotheses: H1 supported (p < 0.001); H2 supported (p = 0.007); H3 supported (p = 0.002); H4 supported (p < 0.001); H5 not supported (p = 0.312); H6 supported (p < 0.001)
+[09:45:41] Rule violations: 0 in 1,528,738 windows    Scenario checks: 65/65    Negative controls caught: 3/3
+[09:45:41] ==============================================================================
+[09:45:41] Independent recomputation from the object-level log: every number agrees
+[09:45:41] Full list of numbers, how each is computed and where to check it: C:\Users\shobh\psa_levels_code\psa_levels\results\RUN_REPORT.md
+[09:45:41] done in 1003 s -> C:\Users\shobh\psa_levels_code\psa_levels\results/
+
+===== run started 2026-12-04 09:06:10: run_all.py --adapter ninapro --data C:\Users\shobh\psa_levels_code\psa_levels\ninapro --out C:\Users\shobh\psa_levels_code\psa_levels\results =====
+[09:06:10] [scen] 65/65 scenario checks passed; negative controls failed as required: 3/3
+[09:06:10] [tune] skipped: C:\Users\shobh\psa_levels_code\psa_levels\results\params_frozen.json exists (parameters stay frozen; --refreeze overrides)
+[09:06:10] [main]
+[09:06:14]   main DB2: 10 participants x 8 configurations
+[09:06:19]   main DB3: 11 participants x 8 configurations
+[09:06:19] [perwin]
+[09:06:22]   single-window ablation DB2: 10 participants x 8 configurations
+[09:06:22] [raw]
+[09:06:25]   uncalibrated single-window ablation DB2: 10 participants
+[09:06:25] [sweep]
+[09:06:29]   sweep r=0.5
+[09:06:33]   sweep r=0.6
+[09:06:37]   sweep r=0.7
+[09:06:41]   sweep r=0.8
+[09:06:45]   sweep r=0.9
+[09:06:49]   sweep r=0.95
+[09:06:49] [noise]
+[09:06:52]   decoder noise sd=0.0
+[09:06:56]   decoder noise sd=0.5
+[09:07:00]   decoder noise sd=1.0
+[09:07:04]   decoder noise sd=1.5
+[09:07:04] [drift]
+[09:07:18]   drift DB6 day1: 10 participants (decoder trained on day1)
+[09:07:30]   drift DB6 day2: 10 participants (decoder trained on day1)
+[09:07:44]   drift DB6 day3: 10 participants (decoder trained on day1)
+[09:07:57]   drift DB6 day4: 10 participants (decoder trained on day1)
+[09:08:13]   drift DB6 day5: 10 participants (decoder trained on day1)
+[09:08:13] [sens]
+[09:08:14]   sensitivity: frozen
+[09:08:15]   sensitivity: harm x0.5
+[09:08:17]   sensitivity: harm x2
+[09:08:19]   sensitivity: c_w x0.5
+[09:08:20]   sensitivity: c_w x2
+[09:08:22]   sensitivity: tau=0.05
+[09:08:23]   sensitivity: tau=0.15
+[09:08:25]   sensitivity: tau=0.20
+[09:08:27]   sensitivity: theta_o=0.50
+[09:08:28]   sensitivity: theta_o=0.70
+[09:08:30]   sensitivity: rho_min=0.60
+[09:08:31]   sensitivity: rho_min=0.80
+[09:08:33]   sensitivity: theta_c=0.50
+[09:08:34]   sensitivity: theta_c=0.70
+[09:08:36]   sensitivity: informative context confidence
+[09:08:36] [analyze]
+[09:12:01]   rule violations (must be 0): 0 in 1528738 windows
+[09:12:01] hypothesis        p  supported
+[09:12:01]         H1 0.000977       True
+[09:12:01]         H2 0.006836       True
+[09:12:01]         H3 0.001953       True
+[09:12:01]         H4 0.000017       True
+[09:12:01]         H5 0.312500      False
+[09:12:01]         H6 0.000977       True
+[09:12:01] ==============================================================================
+[09:12:01] IMPORTANT NUMBERS OF THIS RUN (full list with sources: RUN_REPORT.md)
+[09:12:01] ==============================================================================
+[09:12:01] Participants: 10 held-out DB2, 11 DB3, 10 DB6; 48 objects each per configuration
+[09:12:01] Decoder: first grasp correct 58%; confidence 0.59 vs accuracy 0.57; ECE 0.12
+[09:12:01] Belief: beta 0.5, eps 0.1
+[09:12:01] Utility per object, mean [95% CI]:
+[09:12:01]   L0 user-only    0.28 [0.21, 0.34]
+[09:12:01]   L1              0.46 [0.38, 0.53]
+[09:12:01]   L2              0.41 [0.35, 0.48]
+[09:12:01]   L3              0.47 [0.42, 0.52]
+[09:12:01]   L4              0.47 [0.42, 0.53]
+[09:12:01]   Simple blend    0.54 [0.48, 0.59]
+[09:12:01]   Autonomy-only   −0.21 [−0.34, −0.10]
+[09:12:01]   Oracle          0.79 [0.76, 0.81]
+[09:12:01] L1 - user-only: +0.180 [0.100, 0.255]    L2 - user-only: +0.135 [0.097, 0.176]
+[09:12:01] L2 - autonomy-only: +0.624 [0.503, 0.766]    L2 - blend: −0.124 [−0.189, −0.053]
+[09:12:01] L3 - user-only, context right / wrong: +0.377 / −0.704    R6 worth: +0.134 [0.046, 0.240]
+[09:12:01] Hypotheses: H1 supported (p < 0.001); H2 supported (p = 0.007); H3 supported (p = 0.002); H4 supported (p < 0.001); H5 not supported (p = 0.312); H6 supported (p < 0.001)
+[09:12:01] Rule violations: 0 in 1,528,738 windows    Scenario checks: 65/65    Negative controls caught: 3/3
+[09:12:01] ==============================================================================
+[09:12:01] Independent recomputation from the object-level log: every number agrees
+[09:12:01] Full list of numbers, how each is computed and where to check it: C:\Users\shobh\psa_levels_code\psa_levels\results\RUN_REPORT.md
+[09:12:01] done in 350 s -> C:\Users\shobh\psa_levels_code\psa_levels\results/
+
+===== run started 2026-12-04 09:27:14: run_all.py --adapter ninapro --data C:\Users\shobh\psa_levels_code\psa_levels\ninapro --out C:\Users\shobh\psa_levels_code\psa_levels\results =====
+[09:27:14] [scen] 65/65 scenario checks passed; negative controls failed as required: 3/3
+[09:27:14] [tune] skipped: C:\Users\shobh\psa_levels_code\psa_levels\results\params_frozen.json exists (parameters stay frozen; --refreeze overrides)
+[09:27:14] [main]
+[09:27:18]   main DB2: 10 participants x 8 configurations
+[09:27:22]   main DB3: 11 participants x 8 configurations
+[09:27:22] [perwin]
+[09:27:25]   single-window ablation DB2: 10 participants x 8 configurations
+[09:27:25] [raw]
+[09:27:28]   uncalibrated single-window ablation DB2: 10 participants
+[09:27:28] [sweep]
+[09:27:33]   sweep r=0.5
+[09:27:37]   sweep r=0.6
+[09:27:41]   sweep r=0.7
+[09:27:45]   sweep r=0.8
+[09:27:49]   sweep r=0.9
+[09:27:53]   sweep r=0.95
+[09:27:53] [noise]
+[09:27:56]   decoder noise sd=0.0
+[09:28:00]   decoder noise sd=0.5
+[09:28:04]   decoder noise sd=1.0
+[09:28:08]   decoder noise sd=1.5
+[09:28:08] [drift]
+[09:28:22]   drift DB6 day1: 10 participants (decoder trained on day1)
+[09:28:34]   drift DB6 day2: 10 participants (decoder trained on day1)
+[09:28:47]   drift DB6 day3: 10 participants (decoder trained on day1)
+[09:29:00]   drift DB6 day4: 10 participants (decoder trained on day1)
+[09:29:14]   drift DB6 day5: 10 participants (decoder trained on day1)
+[09:29:14] [sens]
+[09:29:16]   sensitivity: frozen
+[09:29:17]   sensitivity: harm x0.5
+[09:29:19]   sensitivity: harm x2
+[09:29:20]   sensitivity: c_w x0.5
+[09:29:22]   sensitivity: c_w x2
+[09:29:23]   sensitivity: tau=0.05
+[09:29:25]   sensitivity: tau=0.15
+[09:29:26]   sensitivity: tau=0.20
+[09:29:28]   sensitivity: theta_o=0.50
+[09:29:29]   sensitivity: theta_o=0.70
+[09:29:31]   sensitivity: rho_min=0.60
+[09:29:32]   sensitivity: rho_min=0.80
+[09:29:34]   sensitivity: theta_c=0.50
+[09:29:35]   sensitivity: theta_c=0.70
+[09:29:37]   sensitivity: informative context confidence
+[09:29:37] [analyze]
+[09:33:12]   rule violations (must be 0): 0 in 1528738 windows
+[09:33:12] hypothesis        p  supported
+[09:33:12]         H1 0.000977       True
+[09:33:12]         H2 0.006836       True
+[09:33:12]         H3 0.001953       True
+[09:33:12]         H4 0.000017       True
+[09:33:12]         H5 0.312500      False
+[09:33:12]         H6 0.000977       True
+[09:33:12] ==============================================================================
+[09:33:12] IMPORTANT NUMBERS OF THIS RUN (full list with sources: RUN_REPORT.md)
+[09:33:12] ==============================================================================
+[09:33:12] Participants: 10 held-out DB2, 11 DB3, 10 DB6; 48 objects each per configuration
+[09:33:12] Decoder: first grasp correct 58%; confidence 0.59 vs accuracy 0.57; ECE 0.12
+[09:33:12] Belief: beta 0.5, eps 0.1
+[09:33:12] Utility per object, mean [95% CI]:
+[09:33:12]   L0 user-only    0.28 [0.21, 0.34]
+[09:33:12]   L1              0.46 [0.38, 0.53]
+[09:33:12]   L2              0.41 [0.35, 0.48]
+[09:33:12]   L3              0.47 [0.42, 0.52]
+[09:33:12]   L4              0.47 [0.42, 0.53]
+[09:33:12]   Simple blend    0.54 [0.48, 0.59]
+[09:33:12]   Autonomy-only   −0.21 [−0.34, −0.10]
+[09:33:12]   Oracle          0.79 [0.76, 0.81]
+[09:33:12] L1 - user-only: +0.180 [0.100, 0.255]    L2 - user-only: +0.135 [0.097, 0.176]
+[09:33:12] L2 - autonomy-only: +0.624 [0.503, 0.766]    L2 - blend: −0.124 [−0.189, −0.053]
+[09:33:12] L3 - user-only, context right / wrong: +0.377 / −0.704    R6 worth: +0.134 [0.046, 0.240]
+[09:33:12] Hypotheses: H1 supported (p < 0.001); H2 supported (p = 0.007); H3 supported (p = 0.002); H4 supported (p < 0.001); H5 not supported (p = 0.312); H6 supported (p < 0.001)
+[09:33:12] Rule violations: 0 in 1,528,738 windows    Scenario checks: 65/65    Negative controls caught: 3/3
+[09:33:12] ==============================================================================
+[09:33:12] Independent recomputation from the object-level log: every number agrees
+[09:33:12] Full list of numbers, how each is computed and where to check it: C:\Users\shobh\psa_levels_code\psa_levels\results\RUN_REPORT.md
+[09:33:12] done in 357 s -> C:\Users\shobh\psa_levels_code\psa_levels\results/

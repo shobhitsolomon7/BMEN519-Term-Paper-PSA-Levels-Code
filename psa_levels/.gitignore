@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Ninapro recordings: public, but each user downloads them under their own registration
+data/
+ninapro/
+*.mat
+
+# Caches and large per-window logs written by the run
+cache/
+results/**/*.parquet
+results/**/*.pkl
+results/**/windows*.csv
+
+# Paper drafts
+*.docx
+~$*
